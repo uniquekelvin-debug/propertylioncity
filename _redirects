@@ -1,0 +1,18 @@
+# Old WordPress URLs -> home page (keeps old backlinks working after the move)
+/project/*  /  301
+/new-condominiums  /  301
+/new-condominiums/  /  301
+/commercial-and-industrial-projects  /  301
+/commercial-and-industrial-projects/  /  301
+/overseas-projects  /  301
+/overseas-projects/  /  301
+/brand-new-landed  /  301
+/brand-new-landed/  /  301
+/resale-listings  /  301
+/resale-listings/  /  301
+/rental  /  301
+/rental/  /  301
+/direct-developer-sales  /  301
+/direct-developer-sales/  /  301
+/singapore-new-launch-property-portfolio  /  301
+/singapore-new-launch-property-portfolio/  /  301
