@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://propertylioncity.com/woods-square/sitemap.xml
