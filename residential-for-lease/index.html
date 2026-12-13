@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Residential Leasing | Property Lion City – Kelvin Lim</title>
+    <meta name="description" content="Browse premium residential units for lease in Singapore. Partially furnished apartments, condos, townhouses & bungalows. Contact Kelvin Lim 93388999 for viewings.">
+    <meta name="geo.region" content="SG">
+    <meta name="geo.placename" content="Singapore">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Kelvin Lim – Huttons Asia">
+    <link rel="canonical" href="https://propertylioncity.com/residential-for-lease">
+
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MN2DBC6T"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+            background: #f8faff;
+            color: #1e2b3c;
+            line-height: 1.5;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ---------- HEADER ---------- */
+        header {
+            background: #0b2a4f;
+            color: #ffffff;
+            padding: 16px 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .header-flex {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .logo-area a {
+            color: #ffffff;
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+        }
+        .logo-area a span {
+            color: #f9c74f;
+        }
+        .whatsapp-btn {
+            background: #25d366;
+            color: #0b2a4f;
+            font-weight: 700;
+            padding: 10px 22px;
+            border-radius: 40px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1rem;
+            transition: 0.2s;
+            border: 2px solid #1ebe5d;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+        .whatsapp-btn:hover {
+            background: #1ebe5d;
+            color: #ffffff;
+            border-color: #25d366;
+        }
+        .whatsapp-btn i {
+            font-size: 1.3rem;
+        }
+
+        /* ---------- INTRO ---------- */
+        .intro-section {
+            background: #ffffff;
+            padding: 38px 0 28px;
+            border-bottom: 1px solid #d9e2ef;
+        }
+        .intro-section h1 {
+            font-size: 2.2rem;
+            color: #0b2a4f;
+            margin-bottom: 12px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+        .intro-section p {
+            font-size: 1.1rem;
+            color: #2e3e54;
+            max-width: 950px;
+            margin-bottom: 10px;
+        }
+        .highlight {
+            background: #eef5ff;
+            padding: 16px 22px;
+            border-radius: 14px;
+            border-left: 6px solid #0b2a4f;
+            margin-top: 18px;
+            color: #0b2a4f;
+            font-weight: 500;
+        }
+        .highlight strong {
+            color: #0b2a4f;
+        }
+
+        /* ---------- TABLE / CARDS ---------- */
+        .listings-section {
+            padding: 30px 0 50px;
+        }
+        .listings-section h2 {
+            font-size: 1.9rem;
+            color: #0b2a4f;
+            margin-bottom: 24px;
+            font-weight: 700;
+            border-bottom: 4px solid #f9c74f;
+            display: inline-block;
+            padding-bottom: 6px;
+        }
+        .table-wrapper {
+            overflow-x: auto;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 10px 28px rgba(0,20,40,0.08);
+            padding: 0;
+            border: 1px solid #dde5f0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            min-width: 1400px;
+        }
+        th {
+            background: #0b2a4f;
+            color: #ffffff;
+            font-weight: 600;
+            padding: 16px 12px;
+            text-align: left;
+            white-space: nowrap;
+            font-size: 0.85rem;
+            letter-spacing: 0.3px;
+        }
+        td {
+            padding: 14px 12px;
+            border-bottom: 1px solid #e6ecf3;
+            color: #1e2b3c;
+            vertical-align: top;
+            background: #ffffff;
+        }
+        tr:last-child td {
+            border-bottom: none;
+        }
+        tr:hover td {
+            background: #f4f9ff;
+        }
+        .rental-price {
+            font-weight: 700;
+            color: #0b2a4f;
+            white-space: nowrap;
+        }
+        .unit-badge {
+            background: #eef5ff;
+            color: #0b2a4f;
+            font-weight: 600;
+            padding: 2px 10px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            display: inline-block;
+        }
+        .project-name {
+            font-weight: 700;
+            color: #0b2a4f;
+        }
+        .remarks {
+            font-style: italic;
+            color: #a45e1b;
+            font-weight: 500;
+        }
+
+        /* ---------- CONTACT CARD ---------- */
+        .contact-section {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 32px 36px;
+            margin: 20px 0 50px;
+            box-shadow: 0 10px 30px rgba(0,20,40,0.06);
+            border: 1px solid #dde5f0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .contact-details h3 {
+            color: #0b2a4f;
+            font-size: 1.6rem;
+            margin-bottom: 6px;
+        }
+        .contact-details p {
+            color: #2e3e54;
+            font-size: 1rem;
+            margin: 2px 0;
+        }
+        .contact-details .title-line {
+            font-weight: 600;
+            color: #0b2a4f;
+            margin-top: 10px;
+        }
+        .contact-details .small {
+            font-size: 0.85rem;
+            color: #3f5069;
+        }
+        .contact-buttons {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        .btn-wa {
+            background: #25d366;
+            color: #0b2a4f;
+            font-weight: 700;
+            padding: 14px 32px;
+            border-radius: 60px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            border: 2px solid #1ebe5d;
+            transition: 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-wa:hover {
+            background: #1ebe5d;
+            color: #ffffff;
+            border-color: #25d366;
+        }
+
+        /* ---------- FOOTER ---------- */
+        footer {
+            background: #0b2a4f;
+            color: #d9e2ef;
+            padding: 24px 0;
+            text-align: center;
+            font-size: 0.9rem;
+            border-top: 4px solid #f9c74f;
+        }
+        footer a {
+            color: #f9c74f;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* ---------- MISC ---------- */
+        .note-gst {
+            font-size: 0.85rem;
+            color: #3f5069;
+            margin-top: 14px;
+            font-style: italic;
+        }
+        @media (max-width: 700px) {
+            .intro-section h1 { font-size: 1.7rem; }
+            .contact-section { padding: 24px; }
+            .header-flex { flex-direction: column; align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container header-flex">
+            <div class="logo-area">
+                <a href="https://propertylioncity.com" target="_blank">Property<span>LionCity</span>.com</a>
+            </div>
+            <a href="https://wa.me/6593388999" class="whatsapp-btn" target="_blank" rel="noopener">
+                <span style="font-size:1.4rem;">📱</span> WhatsApp Kelvin Lim – 9338 8999
+            </a>
+        </div>
+    </header>
+
+    <!-- INTRO -->
+    <section class="intro-section">
+        <div class="container">
+            <h1>Residential Units for Lease – Prime Districts</h1>
+            <p>Explore a curated selection of apartments, condominiums, townhouses and bungalows available for lease in Singapore’s most sought-after neighbourhoods. All listings are represented by <strong>Kelvin Lim</strong> (CEA Reg. No. R069425D) of Huttons Asia Pte Ltd.</p>
+            <div class="highlight">
+                <strong>🔥 Featured:</strong> 336 River Valley Road (4BR, $5,900), Leonie Condotel (4BR, $12,700), King Albert Park Bungalow (4BR, $19,500) — view full details below. Flexible lease terms, partially furnished options, immediate availability on selected units.
+            </div>
+            <p class="note-gst">All rental rates are subject to prevailing GST.</p>
+        </div>
+    </section>
+
+    <!-- LISTINGS -->
+    <section class="listings-section">
+        <div class="container">
+            <h2>📋 Available Units – December 2026 Update</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Region</th>
+                            <th>District</th>
+                            <th>Project</th>
+                            <th>Address</th>
+                            <th>Type</th>
+                            <th>Unit No.</th>
+                            <th>Rooms</th>
+                            <th>Baths</th>
+                            <th>Built‑up (sqft)</th>
+                            <th>Rental From</th>
+                            <th>Available</th>
+                            <th>Furnishing</th>
+                            <th>Remarks</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Row 1 -->
+                        <tr>
+                            <td>Central</td>
+                            <td>D09</td>
+                            <td class="project-name">336 RIVER VALLEY ROAD</td>
+                            <td>336 River Valley Road 238366</td>
+                            <td>Apartment</td>
+                            <td>07-01</td>
+                            <td>4 Bedroom</td>
+                            <td>2</td>
+                            <td>1,539</td>
+                            <td class="rental-price">S$5,900</td>
+                            <td>05 Jan 2027</td>
+                            <td>Partially Furnished</td>
+                            <td class="remarks">Lease to end no later than 31 Dec 2028.</td>
+                        </tr>
+                        <!-- Row 2 -->
+                        <tr>
+                            <td>Central</td>
+                            <td>D09</td>
+                            <td class="project-name">CAVENAGH LODGE</td>
+                            <td>81 Cavenagh Road 229626</td>
+                            <td>Condominium</td>
+                            <td>01-02</td>
+                            <td>3 Bedroom</td>
+                            <td>2</td>
+                            <td>1,348</td>
+                            <td class="rental-price">S$6,100</td>
+                            <td>22 Mar 2027</td>
+                            <td>Partially Furnished</td>
+                            <td>–</td>
+                        </tr>
+                        <!-- Row 3 -->
+                        <tr>
+                            <td>Central</td>
+                            <td>D09</td>
+                            <td class="project-name">CAVENAGH LODGE</td>
+                            <td>81 Cavenagh Road 229626</td>
+                            <td>Condominium</td>
+                            <td>02-15</td>
+                            <td>3 Bedroom</td>
+                            <td>2</td>
+                            <td>1,509</td>
+                            <td class="rental-price">S$6,300</td>
+                            <td>29 Jan 2027</td>
+                            <td>Partially Furnished</td>
+                            <td>–</td>
+                        </tr>
+                        <!-- Row 4 -->
+                        <tr>
+                            <td>Central</td>
+                            <td>D10</td>
+                            <td class="project-name">DEVONSHIRE BUILDING</td>
+                            <td>20 Devonshire Road 239850</td>
+                            <td>Apartment</td>
+                            <td>03-01</td>
+                            <td>2 Bedroom</td>
+                            <td>1</td>
+                            <td>1,647</td>
+                            <td class="rental-price">S$5,100</td>
+                            <td>31 Mar 2027</td>
+                            <td>Partially Furnished</td>
+                            <td>–</td>
+                        </tr>
+                        <!-- Row 5 -->
+                        <tr>
+                            <td>Central</td>
+                            <td>D10</td>
+                            <td class="project-name">LEONIE CONDOTEL</td>
+                            <td>2 Leonie Hill Road 239192</td>
+                            <td>Condominium</td>
+                            <td>16-01</td>
+                            <td>4 Bedroom</td>
+                            <td>3</td>
+                            <td>2,722</td>
+                            <td class="rental-price">S$12,700</td>
+                            <td>05 Jan 2027</td>
+                            <td>Partially Furnished</td>
+                            <td>–</td>
+                        </tr>
+                        <!-- Row 6 -->
+                        <tr>
+                            <td>Central</td>
+                            <td>D10</td>
+                            <td class="project-name">LEONIE CONDOTEL</td>
+                            <td>2 Leonie Hill Road 239192</td>
+                            <td>Condominium</td>
+                            <td>24-01</td>
+                            <td>4 Bedroom</td>
+                            <td>3</td>
+                            <td>4,843</td>
+                            <td class="rental-price">S$17,500</td>
+                            <td>05 Feb 2027</td>
+                            <td>Partially Furnished</td>
+                            <td>–</td>
+                        </tr>
+                        <!-- Row 7 -->
+                        <tr>
+                            <td>Central</td>
+                            <td>D09</td>
+                            <td class="project-name">THE CAIRNHILL</td>
+                            <td>4 Cairnhill Rise 229740</td>
+                            <td>Apartment</td>
+                            <td>11-02</td>
+                            <td>4 Bedroom</td>
+                            <td>3</td>
+                            <td>2,896</td>
+                            <td class="rental-price">S$7,950</td>
+                            <td>23 Dec 2026</td>
+                            <td>Partially Furnished</td>
+                            <td>–</td>
+                        </tr>
+                        <!-- Row 8 -->
+                        <tr>
+                            <td>Central</td>
+                            <td>D10</td>
+                            <td class="project-name">NASSIM REGENCY</td>
+                            <td>37 Nassim Road 258423</td>
+                            <td>Apartment</td>
+                            <td>05-03</td>
+                            <td>3 Bedroom</td>
+                            <td>2</td>
+                            <td>2,056</td>
+                            <td class="rental-price">S$12,450</td>
+                            <td>28 Dec 2026</td>
+                            <td>Partially Furnished</td>
+                            <td>–</td>
+                        </tr>
+                        <!-- Row 9 -->
+                        <tr>
+                            <td>Central</td>
+                            <td>D11</td>
+                            <td class="project-name">CHANCERY COURT</td>
+                            <td>36H Dunearn Road 309433</td>
+                            <td>Condominium</td>
+                            <td>10-44</td>
+                            <td>2 Bedroom</td>
+                            <td>2</td>
+                            <td>926</td>
+                            <td class="rental-price">S$4,550</td>
+                            <td>12 Jan 2027</td>
+                            <td>Partially Furnished</td>
+                            <td>–</td>
+                        </tr>
+                        <!-- Row 10 -->
+                        <tr>
+                            <td>Central</td>
+                            <td>D11</td>
+                            <td class="project-name">CHANCERY COURT</td>
+                            <td>36H Dunearn Road 309433</td>
+                            <td>Condominium</td>
+                            <td>12-45</td>
+                            <td>2 Bedroom</td>
+                            <td>2</td>
+                            <td>926</td>
+                            <td class="rental-price">S$4,550</td>
+                            <td>13 Jan 2027</td>
+                            <td>Partially Furnished</td>
+                            <td>–</td>
+                        </tr>
+                        <!-- Row 11 -->
+                        <tr>
+                            <td>Central</td>
+                            <td>D11</td>
+                            <td class="project-name">CHANCERY GROVE</td>
+                            <td>27H Chancery Lane 309534</td>
+                            <td>Townhouse</td>
+                            <td>27H</td>
+                            <td>3 Bedroom</td>
+                            <td>2</td>
+                            <td>2,766</td>
+                            <td class="rental-price">S$7,600</td>
+                            <td>01 Feb 2027</td>
+                            <td>Partially Furnished</td>
+                            <td>–</td>
+                        </tr>
+                        <!-- Row 12 -->
+                        <tr>
+                            <td>Central</td>
+                            <td>D12</td>
+                            <td class="project-name">TOWNERVILLE</td>
+                            <td>77 McNair Road 328552</td>
+                            <td>Terrace House</td>
+                            <td>77</td>
+                            <td>4 Bedroom</td>
+                            <td>3</td>
+                            <td>2,918</td>
+                            <td class="rental-price">S$8,800</td>
+                            <td>10 Feb 2027</td>
+                            <td>Partially Furnished</td>
+                            <td>–</td>
+                        </tr>
+                        <!-- Row 13 -->
+                        <tr>
+                            <td>East</td>
+                            <td>D15</td>
+                            <td class="project-name">SIGLAP CENTRE</td>
+                            <td>55 Siglap Road 455871</td>
+                            <td>Apartment</td>
+                            <td>03-01</td>
+                            <td>2 Bedroom</td>
+                            <td>2</td>
+                            <td>1,230</td>
+                            <td class="rental-price">S$4,700</td>
+                            <td>Immediate</td>
+                            <td>Partially Furnished</td>
+                            <td>–</td>
+                        </tr>
+                        <!-- Row 14 -->
+                        <tr>
+                            <td>West</td>
+                            <td>D05</td>
+                            <td class="project-name">KING ALBERT PARK</td>
+                            <td>16 King Albert Park 598296</td>
+                            <td>Bungalow or Detached</td>
+                            <td>16</td>
+                            <td>4 Bedroom</td>
+                            <td>3</td>
+                            <td>10,225</td>
+                            <td class="rental-price">S$19,500</td>
+                            <td>14 Dec 2026</td>
+                            <td>Partially Furnished</td>
+                            <td>–</td>
+                        </tr>
+                        <!-- Row 15 -->
+                        <tr>
+                            <td>West</td>
+                            <td>D05</td>
+                            <td class="project-name">ROYAL PALM MANSIONS</td>
+                            <td>330 Pasir Panjang Road 118655</td>
+                            <td>Apartment</td>
+                            <td>01-02</td>
+                            <td>3 Bedroom</td>
+                            <td>2</td>
+                            <td>1,238</td>
+                            <td class="rental-price">S$5,750</td>
+                            <td>06 Jan 2027</td>
+                            <td>Fully furnished</td>
+                            <td>–</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="note-gst">All rental rates are subject to prevailing GST.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="container">
+        <div class="contact-section">
+            <div class="contact-details">
+                <h3>Kelvin Lim</h3>
+                <p>📞 <strong>+65 9338 8999</strong> (Mobile / WhatsApp)</p>
+                <p>✉️ <a href="mailto:kelvinlim@email.com" style="color:#0b2a4f; text-decoration:none; font-weight:600;">kelvinlim@email.com</a></p>
+                <p class="title-line">Appointed Marketing Representative</p>
+                <p>Lim Khim Guan (Kelvin Lim)</p>
+                <p class="small">Associate Senior Marketing Director • CEA Reg. No.: R069425D</p>
+                <p class="small">Huttons Asia Pte Ltd (CEA Licence No.: L3008899K)</p>
+                <p class="small">CEA Registered Mobile: +65 9338 8999</p>
+            </div>
+            <div class="contact-buttons">
+                <a href="https://wa.me/6593388999" class="btn-wa" target="_blank" rel="noopener">
+                    <span style="font-size:1.5rem;">💬</span> WhatsApp Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Property Lion City – Residential Leasing. All rights reserved. | <a href="https://propertylioncity.com">Main Page</a> | <a href="https://wa.me/6593388999">WhatsApp Kelvin</a></p>
+            <p style="margin-top:8px; font-size:0.8rem; color:#b8c9e0;">Information is accurate as of 09 Dec 2026 and subject to change. All rentals exclusive of GST.</p>
+        </div>
+    </footer>
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MN2DBC6T"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+</body>
+</html>
