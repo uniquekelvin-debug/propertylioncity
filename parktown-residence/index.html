@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parktown Residence | Tampines Integrated Condo | Kelvin Lim</title>
+    <meta name="description" content="Parktown Residence at Tampines Street 62. 1,193 units, 1-5 bedrooms, integrated with Tampines North MRT & mall. By CapitaLand, UOL, SingLand. Contact Kelvin Lim 93388999.">
+    <meta name="keywords" content="Parktown Residence, Tampines condo, integrated development, Tampines North MRT, CapitaLand UOL SingLand, District 18, Kelvin Lim, Huttons">
+    
+    <!-- Google Tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MN2DBC6T"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            color: #1e2a3a;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: #0b2b4a;
+            color: #ffffff;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .logo a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        .logo a span {
+            color: #f5b042;
+        }
+        .header-actions {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+        .header-actions a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: #ffffff !important;
+            padding: 8px 18px;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 700 !important;
+            transition: background-color 0.3s;
+        }
+        .btn-whatsapp:hover {
+            background-color: #1ebe5a;
+            color: #ffffff !important;
+        }
+        .btn-whatsapp i {
+            font-style: normal;
+            font-size: 1.2rem;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #0b2b4a 0%, #1a4a6e 100%);
+            color: #ffffff;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: #e0e7ef;
+            max-width: 800px;
+            margin: 0 auto 25px;
+        }
+        .hero-meta {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .hero-meta span {
+            background: rgba(255,255,255,0.15);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 1rem;
+            color: #ffffff;
+        }
+
+        /* Cards & Sections */
+        section {
+            padding: 50px 0;
+        }
+        .bg-white {
+            background-color: #ffffff;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #0b2b4a;
+            border-left: 5px solid #f5b042;
+            padding-left: 15px;
+        }
+        h3 {
+            font-size: 1.4rem;
+            margin: 25px 0 15px;
+            color: #1e2a3a;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+        .info-card {
+            background: #f8faff;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border: 1px solid #e0e8f0;
+        }
+        .info-card strong {
+            display: block;
+            color: #0b2b4a;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 5px;
+        }
+        .info-card p, .info-card ul {
+            font-size: 1.1rem;
+            color: #1e2a3a;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Table */
+        .unit-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+        .unit-table th {
+            background-color: #0b2b4a;
+            color: #ffffff;
+            padding: 12px;
+            text-align: left;
+        }
+        .unit-table td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #dde4ec;
+        }
+        .unit-table tr:nth-child(even) {
+            background-color: #f8faff;
+        }
+
+        /* Contact Box */
+        .contact-box {
+            background: #0b2b4a;
+            color: #ffffff;
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .contact-box h3 {
+            color: #ffffff;
+            font-size: 1.8rem;
+            margin-top: 0;
+        }
+        .contact-box p {
+            font-size: 1.1rem;
+            margin: 10px 0;
+            color: #e0e7ef;
+        }
+        .contact-box .btn-whatsapp {
+            font-size: 1.2rem;
+            padding: 14px 35px;
+            margin: 20px 0 10px;
+            display: inline-block;
+        }
+        .contact-details {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin: 25px 0 15px;
+            font-size: 1rem;
+            color: #e0e7ef;
+        }
+        .contact-details a {
+            color: #f5b042;
+            text-decoration: none;
+        }
+        .contact-details a:hover {
+            text-decoration: underline;
+        }
+        .disclaimer {
+            font-size: 0.8rem;
+            color: #b0c4de;
+            margin-top: 20px;
+            line-height: 1.4;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1e2a3a;
+            color: #c0cbd8;
+            padding: 30px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        footer a {
+            color: #f5b042;
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .grid-2, .grid-3 {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            .header-flex {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .header-actions {
+                width: 100%;
+                justify-content: space-between;
+            }
+            .contact-box {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-flex">
+            <div class="logo">
+                <a href="https://propertylioncity.com" target="_blank" rel="noopener">Property Lion City<span>.</span></a>
+            </div>
+            <div class="header-actions">
+                <a href="https://wa.me/6593388999" class="btn-whatsapp" target="_blank" rel="noopener">
+                    <i>📞</i> WhatsApp Kelvin
+                </a>
+                <a href="https://proplus.huttons.sg/PARKTOWN-RESIDENCE/R069425D" target="_blank" rel="noopener" style="font-size:0.85rem; color:#f5b042;">Official Project Page →</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1>Parktown Residence</h1>
+            <p>Tampines’ First Fully Integrated Development · Direct Link to Tampines North MRT & Retail Mall</p>
+            <div class="hero-meta">
+                <span>District 18</span>
+                <span>99-Year Leasehold</span>
+                <span>1,193 Units</span>
+                <span>TOP 2030</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="bg-white">
+        <div class="container">
+            <h2>Project Introduction</h2>
+            <p style="font-size:1.1rem; margin-bottom:20px;">
+                Parktown Residence is the residential component of Parktown, a mixed-use quarter at Tampines Street 62. Jointly developed by CapitaLand Development, UOL Group, and Singapore Land Group, this 99-year leasehold condominium offers 1,193 homes across twelve blocks [citation:1][citation:3]. 
+            </p>
+            <p style="font-size:1.1rem; margin-bottom:20px;">
+                Designed as a one-stop lifestyle hub, the development integrates a retail mall, hawker centre, community club, air-conditioned bus interchange, and a direct connection to the future Tampines North MRT station on the Cross Island Line [citation:1]. Residents enjoy seamless access to daily amenities, transport, and a wide range of facilities spread across four thematic zones: The Aquatic Oasis, The Garden Oasis, The Adventure Oasis, and The Lifestyle Oasis [citation:1].
+            </p>
+            <div class="grid-2" style="margin-top:30px;">
+                <div class="info-card">
+                    <strong>Developer</strong>
+                    <p>Joint Venture by CapitaLand Development, UOL Group & Singapore Land Group [citation:5][citation:8]</p>
+                </div>
+                <div class="info-card">
+                    <strong>Location</strong>
+                    <p>Tampines Street 62, District 18 [citation:1]</p>
+                </div>
+                <div class="info-card">
+                    <strong>Tenure</strong>
+                    <p>99 years from 9 October 2023 [citation:5][citation:15]</p>
+                </div>
+                <div class="info-card">
+                    <strong>Expected TOP</strong>
+                    <p>30 June 2030 (Vacant Possession) [citation:5][citation:8]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unit Types -->
+    <section>
+        <div class="container">
+            <h2>Unit Types & Sizes</h2>
+            <p style="margin-bottom:20px;">Choose from a wide range of layouts, from compact 1-bedroom + study to spacious 5-bedroom premium homes. All sizes are approximate and subject to final survey.</p>
+            <table class="unit-table">
+                <thead>
+                    <tr>
+                        <th>Unit Type</th>
+                        <th>Approx. Size (sq ft)</th>
+                        <th>No. of Units</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1-Bedroom + Study</td><td>463 – 506</td><td>73</td></tr>
+                    <tr><td>2-Bedroom</td><td>592</td><td>160</td></tr>
+                    <tr><td>2-Bedroom Premium</td><td>678 – 721</td><td>292</td></tr>
+                    <tr><td>2-Bedroom Premium + Study</td><td>764</td><td>134</td></tr>
+                    <tr><td>3-Bedroom</td><td>926 – 947</td><td>135</td></tr>
+                    <tr><td>3-Bedroom Premium</td><td>1,055 – 1,076</td><td>158</td></tr>
+                    <tr><td>3-Bedroom Premium + Study</td><td>1,163 – 1,184</td><td>115</td></tr>
+                    <tr><td>4-Bedroom</td><td>1,335 – 1,356</td><td>57</td></tr>
+                    <tr><td>4-Bedroom Premium</td><td>1,485 – 1,496</td><td>47</td></tr>
+                    <tr><td>5-Bedroom Premium</td><td>1,679</td><td>22</td></tr>
+                </tbody>
+            </table>
+            <p style="font-size:0.9rem; color:#4a5a6a; margin-top:10px;">Source: Developer’s brochure and floor plans [citation:3].</p>
+        </div>
+    </section>
+
+    <!-- Key Features -->
+    <section class="bg-white">
+        <div class="container">
+            <h2>Key Highlights</h2>
+            <div class="grid-3">
+                <div class="info-card">
+                    <strong>🚆 Transport Connectivity</strong>
+                    <p>Direct access to Tampines North MRT (Cross Island Line) and an integrated air-conditioned bus interchange [citation:1].</p>
+                </div>
+                <div class="info-card">
+                    <strong>🛒 Integrated Amenities</strong>
+                    <p>Retail mall, hawker centre, and community club within the development podium [citation:12].</p>
+                </div>
+                <div class="info-card">
+                    <strong>🌳 Greenery & Spaces</strong>
+                    <p>Nature-inspired landscape with open spaces, two pool gardens (Park East & Park West), and a Green Boulevard [citation:1][citation:3].</p>
+                </div>
+                <div class="info-card">
+                    <strong>🏫 Nearby Schools</strong>
+                    <p>Close to Angsana Primary, Poi Ching School, Ngee Ann Secondary, Temasek Polytechnic, and SUTD [citation:1].</p>
+                </div>
+                <div class="info-card">
+                    <strong>🏊 Thematic Facilities</strong>
+                    <p>Over 70 facilities across four zones: Aquatic Oasis, Garden Oasis, Adventure Oasis, and Lifestyle Oasis [citation:1][citation:9].</p>
+                </div>
+                <div class="info-card">
+                    <strong>🏢 Reputable Developers</strong>
+                    <p>Joint venture by CapitaLand Development, UOL Group, and Singapore Land Group [citation:5].</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section>
+        <div class="container">
+            <div class="contact-box">
+                <h3>Register Your Interest</h3>
+                <p>Get the latest price list, balance units, and showflat appointment.</p>
+                <p style="font-size:1rem; color:#b0c4de;">Contact Kelvin Lim directly for priority access and developer-appointed pricing.</p>
+                
+                <a href="https://wa.me/6593388999" class="btn-whatsapp" target="_blank" rel="noopener">
+                    <i>💬</i> WhatsApp +65 9338 8999
+                </a>
+
+                <div class="contact-details">
+                    <span>📞 <a href="tel:+6593388999">+65 9338 8999</a></span>
+                    <span>✉️ <a href="mailto:kelvinlim@email.com">kelvinlim@email.com</a></span>
+                </div>
+
+                <div class="disclaimer">
+                    <strong>Kelvin Lim</strong> (Lim Khim Guan)<br>
+                    Associate Senior Marketing Director • CEA Reg. No.: R069425D<br>
+                    Huttons Asia Pte Ltd (CEA Licence No.: L3008899K)<br>
+                    CEA Registered Mobile: +65 9338 8999
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Property Lion City. All rights reserved.</p>
+            <p style="margin-top:8px;">
+                <a href="https://propertylioncity.com" target="_blank" rel="noopener">Back to Main Page</a> | 
+                <a href="https://proplus.huttons.sg/PARKTOWN-RESIDENCE/R069425D" target="_blank" rel="noopener">Official Project Page (Huttons)</a>
+            </p>
+            <p style="margin-top:15px; font-size:0.8rem; color:#8899aa;">
+                Disclaimer: Information is accurate as of the date of publication and is subject to change without notice. Prices and unit availability are indicative and subject to final confirmation. This is not a offer or contract.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

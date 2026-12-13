@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penrith Condo | Queenstown New Launch by Kelvin Lim</title>
+  <meta name="description" content="Penrith at Margaret Drive, Queenstown. 462 units, 2-4 bedrooms, 99-year leasehold. Walk to Queenstown MRT. Contact Kelvin Lim 93388999 for developer pricing and showflat appointment.">
+  <meta name="keywords" content="Penrith condo, Queenstown new launch, Margaret Drive, Penrith showflat, Kelvin Lim Huttons, R069425D">
+  <meta name="author" content="Kelvin Lim">
+  <meta property="og:title" content="Penrith Condo Queenstown | Kelvin Lim 93388999">
+  <meta property="og:description" content="First private residential launch in Margaret Drive in 7 years. 2-4 bedroom units from $1.495M. Walk to Queenstown MRT.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://propertylioncity.com/penrith">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #1e1e1e;
+      background-color: #f5f5f0;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    /* Header */
+    .header {
+      background-color: #2d4a3e;
+      color: #ffffff;
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .logo a:hover {
+      color: #d4e6c3;
+    }
+    .whatsapp-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #25D366;
+      color: #ffffff;
+      padding: 10px 20px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background-color 0.2s ease;
+    }
+    .whatsapp-btn:hover {
+      background-color: #1da851;
+      color: #ffffff;
+    }
+    .whatsapp-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: #ffffff;
+    }
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #2d4a3e 0%, #3d5e4f 100%);
+      color: #ffffff;
+      padding: 60px 0 50px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.4rem;
+      margin-bottom: 12px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .hero .subhead {
+      font-size: 1.15rem;
+      color: #e0e8da;
+      max-width: 700px;
+      margin: 0 auto 8px;
+    }
+    .hero .tagline {
+      font-size: 1rem;
+      color: #c8d9bc;
+      margin-top: 8px;
+    }
+    /* Main content cards */
+    .section {
+      margin: 40px 0;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 30px 28px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+      margin-bottom: 28px;
+    }
+    .card h2 {
+      font-size: 1.6rem;
+      color: #2d4a3e;
+      margin-bottom: 16px;
+      border-bottom: 3px solid #d4e6c3;
+      padding-bottom: 10px;
+    }
+    .card h3 {
+      font-size: 1.2rem;
+      color: #2d4a3e;
+      margin: 20px 0 10px;
+    }
+    .card p {
+      margin-bottom: 14px;
+      color: #2a2a2a;
+    }
+    .card ul {
+      margin-left: 20px;
+      margin-bottom: 16px;
+    }
+    .card li {
+      margin-bottom: 6px;
+      color: #2a2a2a;
+    }
+    .highlight-box {
+      background-color: #f0f7eb;
+      border-left: 4px solid #2d4a3e;
+      padding: 18px 22px;
+      border-radius: 6px;
+      margin: 18px 0;
+    }
+    .highlight-box p {
+      margin-bottom: 6px;
+      color: #1e1e1e;
+    }
+    .highlight-box strong {
+      color: #1e3a2f;
+    }
+    /* Table */
+    .unit-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+      font-size: 0.95rem;
+    }
+    .unit-table th {
+      background-color: #2d4a3e;
+      color: #ffffff;
+      padding: 12px 14px;
+      text-align: left;
+      font-weight: 600;
+    }
+    .unit-table td {
+      padding: 11px 14px;
+      border-bottom: 1px solid #e0e0e0;
+      color: #1e1e1e;
+    }
+    .unit-table tr:nth-child(even) {
+      background-color: #f9f9f7;
+    }
+    .unit-table tr:hover {
+      background-color: #f0f7eb;
+    }
+    /* Contact */
+    .contact-section {
+      background-color: #ffffff;
+      border-radius: 12px;
+      padding: 30px 28px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+      margin-bottom: 28px;
+    }
+    .contact-section h2 {
+      font-size: 1.6rem;
+      color: #2d4a3e;
+      margin-bottom: 16px;
+      border-bottom: 3px solid #d4e6c3;
+      padding-bottom: 10px;
+    }
+    .contact-info p {
+      margin-bottom: 8px;
+      color: #2a2a2a;
+      font-size: 1rem;
+    }
+    .contact-info a {
+      color: #2d4a3e;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+    .cta-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .btn-primary {
+      display: inline-block;
+      background-color: #2d4a3e;
+      color: #ffffff;
+      padding: 14px 32px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: background-color 0.2s;
+    }
+    .btn-primary:hover {
+      background-color: #1e3a2f;
+      color: #ffffff;
+    }
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: #25D366;
+      color: #ffffff;
+      padding: 14px 32px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: background-color 0.2s;
+    }
+    .btn-whatsapp:hover {
+      background-color: #1da851;
+      color: #ffffff;
+    }
+    .btn-whatsapp svg {
+      width: 22px;
+      height: 22px;
+      fill: #ffffff;
+    }
+    /* Footer */
+    .footer {
+      background-color: #1e2e26;
+      color: #c8d9bc;
+      padding: 30px 0;
+      text-align: center;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+    .footer a {
+      color: #d4e6c3;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .footer .disclaimer {
+      max-width: 900px;
+      margin: 16px auto 0;
+      font-size: 0.8rem;
+      color: #a0b898;
+      line-height: 1.5;
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+      .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .unit-table {
+        font-size: 0.85rem;
+      }
+      .unit-table th,
+      .unit-table td {
+        padding: 9px 10px;
+      }
+      .card {
+        padding: 22px 18px;
+      }
+    }
+    @media (max-width: 480px) {
+      .hero h1 {
+        font-size: 1.5rem;
+      }
+      .cta-buttons {
+        flex-direction: column;
+      }
+      .btn-primary,
+      .btn-whatsapp {
+        text-align: center;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo">
+        <a href="https://propertylioncity.com">← Property Lion City</a>
+      </div>
+      <a href="https://wa.me/6593388999" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        WhatsApp Kelvin Lim
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>Penrith · Queenstown</h1>
+      <p class="subhead">First private residential launch in Margaret Drive in 7 years</p>
+      <p class="tagline">2 to 4 Bedroom Units · 99-Year Leasehold · Walk to Queenstown MRT</p>
+    </div>
+  </section>
+
+  <div class="container">
+
+    <!-- Introduction -->
+    <section class="section">
+      <div class="card">
+        <h2>About Penrith</h2>
+        <p>Penrith is a 99-year leasehold condominium development located at 70 and 72 Margaret Drive in District 3, Queenstown. Jointly developed by Hong Leong Holdings Limited, Hong Realty (Private) Limited, and GuocoLand Limited, this project marks the first private residential launch in the Margaret Drive area since 2018.</p>
+        <p>The development comprises two 40-storey towers housing a total of 462 residential units on a site spanning approximately 102,497 square feet. Inspired by the historic market town of Penrith in Cumbria, England, the landscape and communal spaces reflect English heritage design reinterpreted for modern living. Select high-floor units enjoy unobstructed views of the city skyline and surrounding greenery.</p>
+        <div class="highlight-box">
+          <p><strong>Key Facts:</strong></p>
+          <p>📍 Address: 70 & 72 Margaret Drive, Singapore 149926 / 149927</p>
+          <p>🏢 Developer: Hong Leong Holdings, Hong Realty, GuocoLand</p>
+          <p>📐 Site Area: Approx. 102,497 sq ft</p>
+          <p>🏗️ Towers: 2 blocks, 40 storeys each</p>
+          <p>🔑 Total Units: 462</p>
+          <p>📅 Expected TOP: 2029</p>
+          <p>📜 Tenure: 99 years from 4 November 2024</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="section">
+      <div class="card">
+        <h2>Location & Connectivity</h2>
+        <p>Penrith enjoys a prime city-fringe location with excellent accessibility to key business and lifestyle hubs.</p>
+        <ul>
+          <li><strong>Queenstown MRT (East-West Line):</strong> Approximately 4-minute sheltered walk from the development</li>
+          <li><strong>Direct train access:</strong> Raffles Place and the Central Business District are about 5 stops away</li>
+          <li><strong>Major expressways:</strong> Ayer Rajah Expressway (AYE), Central Expressway (CTE), and Pan Island Expressway (PIE) are easily accessible</li>
+          <li><strong>Nearby lifestyle destinations:</strong> Orchard Road, Dempsey Hill, IKEA Alexandra, Anchorpoint, Queensway Shopping Centre, and Margaret Drive Hawker Centre</li>
+          <li><strong>Schools within proximity:</strong> Queenstown Primary School (within 1km), and other reputable schools in the vicinity</li>
+          <li><strong>Parks and recreation:</strong> Alexandra Canal Linear Park, Rail Corridor, and Kent Ridge Park</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Unit Types -->
+    <section class="section">
+      <div class="card">
+        <h2>Unit Types & Indicative Pricing</h2>
+        <p>Penrith offers a refined mix of 2-bedroom to 4-bedroom premium layouts designed for functionality and comfort. Full-height windows capture panoramic views of the cityscape and surrounding greenery.</p>
+        <table class="unit-table">
+          <thead>
+            <tr>
+              <th>Unit Type</th>
+              <th>Size Range (sq ft)</th>
+              <th>No. of Units</th>
+              <th>Indicative Starting Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2-Bedroom</td>
+              <td>614</td>
+              <td>76</td>
+              <td>From $1.495 million</td>
+            </tr>
+            <tr>
+              <td>2-Bedroom Premium</td>
+              <td>678</td>
+              <td>78</td>
+              <td>From $1.665 million</td>
+            </tr>
+            <tr>
+              <td>3-Bedroom</td>
+              <td>786 – 850</td>
+              <td>117</td>
+              <td>From $1.973 million</td>
+            </tr>
+            <tr>
+              <td>3-Bedroom Premium</td>
+              <td>936 – 1,066</td>
+              <td>77</td>
+              <td>Enquire for pricing</td>
+            </tr>
+            <tr>
+              <td>4-Bedroom</td>
+              <td>1,173</td>
+              <td>76</td>
+              <td>From $3.078 million</td>
+            </tr>
+            <tr>
+              <td>4-Bedroom Premium</td>
+              <td>1,281</td>
+              <td>38</td>
+              <td>Enquire for pricing</td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="font-size: 0.9rem; color: #555; margin-top: 10px;">Pricing is indicative and subject to change. Contact Kelvin Lim for the latest available units and developer pricing.</p>
+      </div>
+    </section>
+
+    <!-- Facilities -->
+    <section class="section">
+      <div class="card">
+        <h2>Facilities & Amenities</h2>
+        <p>Penrith offers a comprehensive suite of facilities designed for families and individuals alike:</p>
+        <ul>
+          <li><strong>Swimming Pool Zone:</strong> Main pool (approx. 825 sq m), wading deck, spa seats, aqua deck</li>
+          <li><strong>Clubhouse:</strong> Two-storey facility with function rooms, library, reading room, gym, games room, and lounge</li>
+          <li><strong>Roof Gardens (40th Storey):</strong> Both towers feature elevated retreats with BBQ areas, alfresco dining, yoga lawn, and panoramic views</li>
+          <li><strong>Sports & Fitness:</strong> Tennis court, 3-generation fitness zone, adult fitness stations</li>
+          <li><strong>Family & Children:</strong> Children's play zone, splash pool, playground, and an Early Childhood Development Centre with dedicated drop-off point</li>
+          <li><strong>Landscaped Gardens:</strong> Rose sanctuary, willow lane, spice trail, water lily pond, and multiple themed gardens</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Developer Link -->
+    <section class="section">
+      <div class="card">
+        <h2>Official Project Information</h2>
+        <p>For the latest available units, floor plans, site plans, and elevation charts, visit the appointed marketing representative's project page:</p>
+        <p><a href="https://proplus.huttons.sg/PENRITH/R069425D" target="_blank" rel="noopener noreferrer" style="color: #2d4a3e; font-weight: 700; font-size: 1.1rem;">→ View Penrith Project Details on Huttons ProPlus</a></p>
+        <p style="font-size: 0.9rem; color: #555; margin-top: 10px;">Link opens the official Huttons project page for appointed marketing representative Lim Khim Guan (Kelvin Lim), CEA Reg. No. R069425D.</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section">
+      <h2>Contact Kelvin Lim</h2>
+      <div class="contact-info">
+        <p><strong>Lim Khim Guan (Kelvin Lim)</strong></p>
+        <p>Associate Senior Marketing Director</p>
+        <p>CEA Reg. No.: R069425D</p>
+        <p>Huttons Asia Pte Ltd (CEA Licence No.: L3008899K)</p>
+        <p>📱 Mobile / WhatsApp: <a href="tel:+6593388999">+65 9338 8999</a></p>
+        <p>✉️ Email: <a href="mailto:kelvinlim@email.com">kelvinlim@email.com</a></p>
+      </div>
+      <div class="cta-buttons">
+        <a href="https://wa.me/6593388999" class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          WhatsApp Me
+        </a>
+        <a href="https://proplus.huttons.sg/PENRITH/R069425D" class="btn-primary" target="_blank" rel="noopener noreferrer">View Project Details</a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p><a href="https://propertylioncity.com">Property Lion City</a> · Penrith Project Page</p>
+      <p style="margin-top: 8px;">Appointed Marketing Representative: Lim Khim Guan (Kelvin Lim) · CEA Reg. No.: R069425D · Huttons Asia Pte Ltd (CEA Licence No.: L3008899K)</p>
+      <p class="disclaimer">Disclaimer: This webpage is for informational purposes only and does not constitute an offer or contract. All information, including pricing, unit sizes, and availability, is subject to change without prior notice. While reasonable care has been taken in preparing this content, no warranty is given as to its accuracy. Prospective purchasers should independently verify all information and refer to the official project documents and Sale & Purchase Agreement.</p>
+    </div>
+  </footer>
+
+  <!-- Google Tag -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MN2DBC6T"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+
+</body>
+</html>
