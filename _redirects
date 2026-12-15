@@ -1,1 +1,4 @@
-/*    /index.html    200
+# Cloudflare redirects for propertylioncity.com
+# Old spelling of the 2 Tan Sim Boh Road page -> correct address
+/2-tan-boh-sim-road    /2-tan-sim-boh-road/    301
+/2-tan-boh-sim-road/   /2-tan-sim-boh-road/    301
