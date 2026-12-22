@@ -2,3 +2,7 @@
 # Old spelling of the 2 Tan Sim Boh Road page -> correct address
 /2-tan-boh-sim-road    /2-tan-sim-boh-road/    301
 /2-tan-boh-sim-road/   /2-tan-sim-boh-road/    301
+#
+# Missing pages are sent to the homepage by 404.html (upload it next to index.html).
+# A "/*" rule is NOT used here: Cloudflare follows _redirects rules even when a
+# real page exists, so it would redirect every page, including the homepage.

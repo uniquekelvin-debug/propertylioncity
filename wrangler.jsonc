@@ -1,0 +1,11 @@
+{
+  "name": "propertylioncity",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    // Folder that holds index.html. "./" means the top folder of your GitHub repo.
+    // If index.html is inside a folder (for example "public"), write "./public"
+    "directory": "./",
+    // Unknown addresses show 404.html, which sends visitors to the homepage
+    "not_found_handling": "404-page"
+  }
+}
